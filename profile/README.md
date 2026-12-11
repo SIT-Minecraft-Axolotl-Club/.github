@@ -47,6 +47,12 @@
 - 已完成一期总进度的 **40%**，由社团成员分工协作、持续施工；
 - 成果通过 [在线地图](https://map.sitmc.club) 对外展示，支持 **2D / 3D 地图**与**实景漫游**，无需安装客户端即可游览校园。
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SIT-Minecraft-Axolotl-Club/.github/main/profile/assets/pixelsit-campus.png" alt="像素上应 · 奉贤校区复原实景" width="100%" />
+  <br />
+  <sub>像素上应 · 奉贤校区复原实景</sub>
+</p>
+
 > 想参与建设？欢迎加入 QQ 群，或直接到 [像素上应](https://www.sitmc.club/pixelsit) 看看我们正在做什么。
 
 ## 生存世界
@@ -96,6 +102,12 @@
 - **B 站**：[@六角恐龙社](https://space.bilibili.com/9888184) · **抖音**：[社团账号](https://v.douyin.com/Yd84UYBOnes/)
 - **游玩指南**：[www.sitmc.club/guide](https://www.sitmc.club/guide) · **资源下载**：[www.sitmc.club/download](https://www.sitmc.club/download) · **社刊**：[Journal](https://www.sitmc.club/journal)
 - **校内同学**：关注每学期社团招新与「百团大战」，或直接到社团活动室找我们
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SIT-Minecraft-Axolotl-Club/.github/main/profile/assets/club-group.jpg" alt="六角恐龙社成员合影" width="100%" />
+  <br />
+  <sub>方块之上，是并肩建造的我们</sub>
+</p>
 
 ### 常用服务
 
