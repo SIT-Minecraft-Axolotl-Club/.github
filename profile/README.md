@@ -59,6 +59,8 @@
 
 [生存世界](https://survival.sitmc.club)是成员日常活动最活跃、参与人数最多的服务器。它不仅是资源采集与建筑创作的场所，更是 SITer 们交流、协作与成长的共同空间。
 
+> 服务器地址：`play.sitmc.club`（Java 版，默认端口 25565）
+
 我们希望生存世界不只是一个游戏存档，而是一个由所有 SITer 共同维护、共同书写的像素家园——一个在方块之上承载想象，在生存之中孕育理想的数字乌托邦。
 
 ## 社团部门
@@ -118,7 +120,7 @@
 | 生存世界 | [survival.sitmc.club](https://survival.sitmc.club) |
 | 用户中心（皮肤站） | [skin.sitmc.club](https://skin.sitmc.club) |
 | 六角恐龙云 | [cloud.sitmc.club](https://cloud.sitmc.club) |
-| 服务器状态查询 | [query.sitmc.club](https://query.sitmc.club) |
+| 服务器状态查询 | [play.sitmc.club](https://query.sitmc.club/play.sitmc.club) |
 
 ## 友情链接
 
@@ -132,7 +134,7 @@
 
 Our flagship project, **PixelSIT**, aims to recreate the university's real terrain and architecture in Minecraft. Started on **September 5, 2023**, it is planned in three phases; phase one—the Fengxian Campus restoration—is currently underway and about **40%** complete. The result is publicly explorable on our [online map](https://map.sitmc.club).
 
-We also run a [survival server](https://survival.sitmc.club), maintain an open-source [launcher](https://github.com/SIT-Minecraft-Axolotl-Club/SITMCLauncher), and develop plugins and tools for the community—see the [project list](#开源项目) above.
+We also run a [survival server](https://survival.sitmc.club) at `play.sitmc.club`, maintain an open-source [launcher](https://github.com/SIT-Minecraft-Axolotl-Club/SITMCLauncher), and develop plugins and tools for the community—see the [project list](#开源项目) above.
 
 **Join us:** [QQ Group 623697015](https://qm.qq.com/q/rCtTVlDhEk) · [contact@sitmc.club](mailto:contact@sitmc.club) · [Website](https://www.sitmc.club/en/) · [Bilibili](https://space.bilibili.com/9888184)
 
