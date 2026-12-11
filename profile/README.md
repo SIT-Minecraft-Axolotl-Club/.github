@@ -41,7 +41,7 @@
 
 ## 像素上应 · PixelSIT
 
-[《像素上应：上海应用技术大学复原计划》](https://www.sitmc.club/pixelsit)始于 **2023 年 9 月 5 日**，是社团目前最主要的长线项目：在 Minecraft 中以 1:1 的比例复原本校各校区的真实地形与建筑风貌，以方块的方式向广大校友呈现上应风采。
+[《像素上应：上海应用技术大学复原计划》](https://www.sitmc.club/pixelsit)始于 **2023 年 9 月 5 日**，是社团目前最主要的长线项目：在 Minecraft 中复原本校各校区的真实地形与建筑风貌，以方块的方式向广大校友呈现上应风采。
 
 - 工程预计分为**三期**，目前正在进行**第一期——奉贤校区复原计划**；
 - 已完成一期总进度的 **40%**，由社团成员分工协作、持续施工；
@@ -103,7 +103,7 @@
 - **邮箱**：[contact@sitmc.club](mailto:contact@sitmc.club)
 - **B 站**：[@六角恐龙社](https://space.bilibili.com/9888184) · **抖音**：[社团账号](https://v.douyin.com/Yd84UYBOnes/)
 - **游玩指南**：[www.sitmc.club/guide](https://www.sitmc.club/guide) · **资源下载**：[www.sitmc.club/download](https://www.sitmc.club/download) · **社刊**：[Journal](https://www.sitmc.club/journal)
-- **校内同学**：关注每学期社团招新与「百团大战」，或直接到社团活动室找我们
+- **校内同学**：关注社团招新与「百团大战」，或通过 QQ 群、邮箱联系我们
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/SIT-Minecraft-Axolotl-Club/.github/main/profile/assets/club-group.jpg" alt="六角恐龙社成员合影" width="100%" />
