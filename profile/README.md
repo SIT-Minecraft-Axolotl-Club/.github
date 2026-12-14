@@ -72,7 +72,7 @@
 
 Our flagship project, **PixelSIT**, aims to recreate the university's real terrain and architecture in Minecraft. Started on **September 5, 2023**, it is planned in three phases; phase one—the Fengxian Campus restoration—is currently underway and about **40%** complete. The result is publicly explorable on our [online map](https://map.sitmc.club).
 
-We also run a [survival server](https://survival.sitmc.club) at `play.sitmc.club`, maintain an open-source [launcher](https://github.com/SIT-Minecraft-Axolotl-Club/SITMCLauncher), and develop plugins and tools for the community—see the [project list](#开源项目) above.
+We also run a [survival server](https://survival.sitmc.club) at `play.sitmc.club`, maintain an open-source [launcher](https://github.com/SIT-Minecraft-Axolotl-Club/SITMCLauncher), and develop plugins and tools for the community—see the [repository list](https://github.com/orgs/SIT-Minecraft-Axolotl-Club/repositories) for more.
 
 **Join us:** [QQ Group 623697015](https://qm.qq.com/q/rCtTVlDhEk) · [contact@sitmc.club](mailto:contact@sitmc.club) · [Website](https://www.sitmc.club/en/) · [Bilibili](https://space.bilibili.com/9888184)
 
