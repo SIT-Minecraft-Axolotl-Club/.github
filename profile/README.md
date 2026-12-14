@@ -31,21 +31,9 @@
 
 从建筑、红石到服务器开发与内容创作，我们相信每一个方块都有意义，每一次尝试都是对世界的正向扩展。
 
-### 我们相信
-
-| 理念 | 含义 |
-| --- | --- |
-| **创造至上 · Creation First** | 创造本身即有价值。无论是建筑、红石、规划还是内容设计，每一次尝试都值得被认真对待。 |
-| **协作共建 · Collaboration** | 单个方块微不足道，连接在一起才能构成世界。我们鼓励分工、沟通与相互尊重。 |
-| **持续迭代 · Continuous Improvement** | 世界不会一次完成。接受不完美，通过复盘、优化与重建让项目不断成长。 |
-
 ## 像素上应 · PixelSIT
 
 [《像素上应：上海应用技术大学复原计划》](https://www.sitmc.club/pixelsit)始于 **2023 年 9 月 5 日**，是社团目前最主要的长线项目：在 Minecraft 中复原本校各校区的真实地形与建筑风貌，以方块的方式向广大校友呈现上应风采。
-
-- 工程预计分为**三期**，目前正在进行**第一期——奉贤校区复原计划**；
-- 已完成一期总进度的 **40%**，由社团成员分工协作、持续施工；
-- 成果通过 [在线地图](https://map.sitmc.club) 对外展示，支持 **2D / 3D 地图**与**实景漫游**，无需安装客户端即可游览校园。
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/SIT-Minecraft-Axolotl-Club/.github/main/profile/assets/pixelsit-campus.png" alt="像素上应 · 奉贤校区复原实景" width="100%" />
@@ -58,8 +46,6 @@
 ## 生存世界
 
 [生存世界](https://survival.sitmc.club)是成员日常活动最活跃、参与人数最多的服务器。它不仅是资源采集与建筑创作的场所，更是 SITer 们交流、协作与成长的共同空间。
-
-> 服务器地址：`play.sitmc.club`（Java 版，默认端口 25565）
 
 我们希望生存世界不只是一个游戏存档，而是一个由所有 SITer 共同维护、共同书写的像素家园——一个在方块之上承载想象，在生存之中孕育理想的数字乌托邦。
 
@@ -111,21 +97,6 @@
   <sub>方块之上，是并肩建造的我们</sub>
 </p>
 
-### 常用服务
-
-| 服务 | 地址 |
-| --- | --- |
-| 官方网站 | [sitmc.club](https://www.sitmc.club) |
-| 像素上应在线地图 | [map.sitmc.club](https://map.sitmc.club) |
-| 生存世界 | [survival.sitmc.club](https://survival.sitmc.club) |
-| 用户中心（皮肤站） | [skin.sitmc.club](https://skin.sitmc.club) |
-| 六角恐龙云 | [cloud.sitmc.club](https://cloud.sitmc.club) |
-| 服务器状态查询 | [play.sitmc.club](https://query.sitmc.club/play.sitmc.club) |
-
-## 友情链接
-
-[上海应用技术大学](https://www.sit.edu.cn) · [Minecraft 高校联盟（MUA）](https://www.mualliance.cn) · [燕山大学 Minecraft 社](https://ysumc.net) · [上海交通大学 Minecraft 社](https://mc.sjtu.cn) · [浙江大学 Minecraft 社](https://www.mczju.com) · [西南科技大学 Minecraft 社](https://www.swustmc.cn) · [西安邮电大学邮立方](https://cop.cooo.site)
-
 ---
 
 ## About Us
@@ -141,10 +112,3 @@ We also run a [survival server](https://survival.sitmc.club) at `play.sitmc.club
 **Find us:** [PixelSIT map](https://map.sitmc.club) · [Survival server](https://survival.sitmc.club) · [Skin / user center](https://skin.sitmc.club/?lang=en) · [Cloud](https://cloud.sitmc.club)
 
 ---
-
-<div align="center">
-<sub>
-「Minecraft」以及「我的世界」为美国微软公司的商标，本站与微软公司没有从属关系。<br />
-Copyright © 2023–2026 SIT-Minecraft · 沪ICP备2022011717号-2
-</sub>
-</div>
