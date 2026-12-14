@@ -49,38 +49,6 @@
 
 我们希望生存世界不只是一个游戏存档，而是一个由所有 SITer 共同维护、共同书写的像素家园——一个在方块之上承载想象，在生存之中孕育理想的数字乌托邦。
 
-## 社团部门
-
-| 部门 | 职责 |
-| --- | --- |
-| **体素艺术部** | 以 Minecraft 为主体的体素艺术创作、设计及成果展示 |
-| **平台运营部** | 社团 Minecraft 服务器的运营、活动策划与组织 |
-| **宣传创作部** | 社团媒体内容创作、新媒体账号维护与多平台宣传 |
-| **技术开发部** | 社团平台及相关服务的维护与技术开发，承担技术教学与交流 |
-| **财务管理部** | 社团财务核查、收入与支出的管理与统计 |
-
-## 开源项目
-
-社团的服务器、启动器、地图与各类玩法插件均以开源方式维护，欢迎试用、反馈与贡献代码：
-
-| 项目 | 简介 | 技术栈 |
-| --- | --- | --- |
-| [SITMCLauncher](https://github.com/SIT-Minecraft-Axolotl-Club/SITMCLauncher) | 基于 Modrinth App 二次开发的社团官方启动器，免费、开源、无广告，登录后可获取社团服务器实例，支持 Windows / Linux / macOS | Rust |
-| [sitmc-launcher](https://github.com/SIT-Minecraft-Axolotl-Club/sitmc-launcher) | 启动器服务端插件：实例清单、远程公告、自更新元数据与后台管理 | PHP |
-| [SITUserCenter](https://github.com/SIT-Minecraft-Axolotl-Club/SITUserCenter) | 基于 Blessing Skin 的社团皮肤站 / 用户中心 | PHP |
-| [yggdrasil-connect](https://github.com/SIT-Minecraft-Axolotl-Club/yggdrasil-connect) | 兼容 PHP 8.3 的 Yggdrasil 外置登录改版，支持 authlib-injector 与 OAuth 身份验证 | PHP |
-| [LiveAtlas](https://github.com/SIT-Minecraft-Axolotl-Club/LiveAtlas) | 社团定制分支：现代 Web 地图前端，加入实景漫游与 2D ↔ 3D 联动（[在线地图](https://map.sitmc.club)） | TypeScript |
-| [Campus-Export](https://github.com/SIT-Minecraft-Axolotl-Club/Campus-Export) | 将 Minecraft Java 存档烘焙为 LiveAtlas 实景漫游资源的导出器 | Python |
-| [Minecraft_AnvilAtlas](https://github.com/SIT-Minecraft-Axolotl-Club/Minecraft_AnvilAtlas) | 把存档转换成纯静态 3D 实景网页的本地可视化构建工具，支持导览与鞘翅飞行竞速 | JavaScript |
-| [ServerQueryApi](https://github.com/SIT-Minecraft-Axolotl-Club/ServerQueryApi) | 查询 Minecraft 服务器状态并渲染成图片的 API | Python |
-| [SITParkourWarrior](https://github.com/SIT-Minecraft-Axolotl-Club/SITParkourWarrior) | 面向 Paper 1.21+ 的跑酷插件：计时模式、节点化关卡、奖牌与排行榜 | Java |
-| [OverEnchanted](https://github.com/SIT-Minecraft-Axolotl-Club/OverEnchanted) | 重写铁砧逻辑，突破原版附魔等级与铁砧经验上限 | Java |
-| [MahjongPlay](https://github.com/SIT-Minecraft-Axolotl-Club/MahjongPlay) | 纯服务端的日式立直麻将插件，无需客户端 Mod | Kotlin |
-
-此外还有 `ParkourPrac`、`SITSegment`、`SITParkourLobby`、`DoNotSpam`、`FunPoop` 等服务于社团服务器的插件与组件，详见[仓库列表](https://github.com/orgs/SIT-Minecraft-Axolotl-Club/repositories)。
-
-> 各项目均遵循其仓库内的开源许可证；欢迎通过 Issue 反馈问题、提交 Pull Request，或加入交流群参与讨论。
-
 ## 加入我们
 
 无论你是建筑党、红石党、插件开发者，还是刚接触 Minecraft 的新朋友，都欢迎加入六角恐龙社：
@@ -88,7 +56,6 @@
 - **QQ 交流群**：[623697015](https://qm.qq.com/q/rCtTVlDhEk)
 - **邮箱**：[contact@sitmc.club](mailto:contact@sitmc.club)
 - **B 站**：[@六角恐龙社](https://space.bilibili.com/9888184) · **抖音**：[社团账号](https://v.douyin.com/Yd84UYBOnes/)
-- **游玩指南**：[www.sitmc.club/guide](https://www.sitmc.club/guide) · **资源下载**：[www.sitmc.club/download](https://www.sitmc.club/download) · **社刊**：[Journal](https://www.sitmc.club/journal)
 - **校内同学**：关注社团招新与「百团大战」，或通过 QQ 群、邮箱联系我们
 
 <p align="center">
